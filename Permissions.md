@@ -1,4 +1,3 @@
-# Permissions
 See all permissions bellow:
 
 > crates.admin.give ➡️ `Give a crate`
