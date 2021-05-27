@@ -1,4 +1,3 @@
-# Commands
 See all commands below:
 
 > /crates give `<player> <crate name> <amount>`
