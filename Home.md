@@ -10,6 +10,6 @@ Download the plugin by clicking [here](https://github.com/RarleyInc/Crates/relea
 
 
 # Notes 
-Plugin's first version. Bugs may be found.
+Plugin's second version. Bugs may be found.
 
 **Author:** Pedro Aguiar
