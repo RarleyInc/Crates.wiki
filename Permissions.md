@@ -1,4 +1,6 @@
 # Permissions
+See all permissions bellow:
+
 > crates.admin.give ➡️ `Give a crate`
 
 > crates.admin.create ➡️ `Create a crate`
